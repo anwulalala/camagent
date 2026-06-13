@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+set -eu
+
+PYTHON="${PYTHON:-/Users/anling/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3}"
+exec "$PYTHON" "$(dirname "$0")/scripts/feishu_doc.py" "$@"
+
